@@ -3,7 +3,7 @@
  "package": "textsage",
  "version": "1.0.0",
  "title": "مكتبة textsage للغة APL",
- "description": "مكتبة textsage للغة APL. كلمات عربية للغة APL تلف حزمة textsage.",
+ "description": "استخلاص الأفكار من النصوص بنماذج محلية بأسماء عربية: الجداول والسبارك.",
  "entry": "textsage_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
